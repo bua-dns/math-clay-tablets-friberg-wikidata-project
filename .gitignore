@@ -1,0 +1,84 @@
+# ──────────────────────────────────────────────
+# Node.js standard ignores
+# ──────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.pnpm-debug.log*
+
+# ──────────────────────────────────────────────
+# Environment and local config
+# ──────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.envrc
+*.local.js
+
+# ──────────────────────────────────────────────
+# Build and output directories
+# ──────────────────────────────────────────────
+dist/
+build/
+coverage/
+.out/
+.temp/
+.tmp/
+.cache/
+*.tsbuildinfo
+
+# ──────────────────────────────────────────────
+# Logs and reports
+# ──────────────────────────────────────────────
+*.log
+logs/
+report.*
+report-*.json
+
+# ──────────────────────────────────────────────
+# OS and IDE cruft
+# ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# ──────────────────────────────────────────────
+# Temporary and test data
+# ──────────────────────────────────────────────
+inspection/
+output/
+reports/
+test-output/
+tmp/
+*.tmp
+*.bak
+*.old
+*.orig
+
+# ──────────────────────────────────────────────
+# Electron / Vue / Nuxt optional
+# ──────────────────────────────────────────────
+.vite/
+.vitepress/
+.nuxt/
+.next/
+.cache/
+out/
+*.app/
+*.asar
+
+# ──────────────────────────────────────────────
+# System files and archives
+# ──────────────────────────────────────────────
+*.zip
+*.tar
+*.gz
+*.7z
