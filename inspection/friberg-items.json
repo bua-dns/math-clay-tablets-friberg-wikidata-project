@@ -1,0 +1,62 @@
+[
+  {
+    "label_en": {
+      "value": "MSCT 1, 014, MS 2728"
+    },
+    "description_en": {
+      "value": "Babylonian cuneiform clay tablet"
+    },
+    "instance_of": {
+      "relation": "Q66018222"
+    },
+    "collection": {
+      "relation": "Q2380144"
+    },
+    "inventory_number": {
+      "value": "MS 2728"
+    },
+    "described_by_source": {
+      "relation": "Q136490190",
+      "pages": "13–15"
+    },
+    "described_at_URL": {
+      "value": "https://cdli.earth/artifacts/251752",
+      "language_of_work_or_name": "English"
+    },
+    "materials": [
+      {
+        "relation": "Q42302"
+      }
+    ]
+  },
+  {
+    "label_en": {
+      "value": "MSCT 1, 014, MS 2729"
+    },
+    "description_en": {
+      "value": "Babylonian cuneiform clay tablet"
+    },
+    "instance_of": {
+      "relation": "Q66018222"
+    },
+    "collection": {
+      "relation": "Q2380144"
+    },
+    "inventory_number": {
+      "value": "MS 2729"
+    },
+    "described_by_source": {
+      "relation": "Q136490190",
+      "pages": "13–15"
+    },
+    "described_at_URL": {
+      "value": "https://cdli.earth/artifacts/251753",
+      "language_of_work_or_name": "English"
+    },
+    "materials": [
+      {
+        "relation": "Q42302"
+      }
+    ]
+  }
+]
